@@ -1,0 +1,21 @@
+ID,Nombre,Edad,Correo,Nota,Curso,Profesor
+1,Juan Pérez,22,juan.perez@example.com,4.5,Matemáticas,Laura Gómez
+2,Ana Torres,19,ana.torres@example.com,3.8,Historia,Carlos Ruiz
+3,Pedro Ramírez,25,pedro.ramirez@example.com,4.9,Matemáticas,Laura Gómez
+4,María López,21,maria.lopez@example.com,2.7,Inglés,Andrés Mejía
+5,Carlos Gómez,23,carlos.gomez@example.com,3.5,Historia,Carlos Ruiz
+6,Laura Martínez,20,laura.martinez@example.com,4.2,Matemáticas,Laura Gómez
+7,Sofía Rodríguez,24,sofia.rodriguez@example.com,3.9,Inglés,Andrés Mejía
+8,Andrés Mejía,26,andres.mejia@example.com,4.8,Historia,Carlos Ruiz
+9,Marta Sánchez,22,marta.sanchez@example.com,2.5,Matemáticas,Laura Gómez
+10,Luis Herrera,21,luis.herrera@example.com,3.6,Inglés,Andrés Mejía
+11,Paula Castillo,20,paula.castillo@example.com,4.1,Historia,Carlos Ruiz
+12,Ricardo Díaz,23,ricardo.diaz@example.com,2.9,Matemáticas,Laura Gómez
+13,Valentina Moreno,19,valentina.moreno@example.com,3.7,Inglés,Andrés Mejía
+14,Camilo Álvarez,24,camilo.alvarez@example.com,4.6,Historia,Carlos Ruiz
+15,Natalia Ríos,22,natalia.rios@example.com,3.3,Matemáticas,Laura Gómez
+16,Felipe Castro,25,felipe.castro@example.com,4.0,Inglés,Andrés Mejía
+17,Daniela Torres,21,daniela.torres@example.com,2.8,Historia,Carlos Ruiz
+18,Manuel Ortega,23,manuel.ortega@example.com,3.4,Matemáticas,Laura Gómez
+19,Gabriela Ruiz,20,gabriela.ruiz@example.com,4.7,Inglés,Andrés Mejía
+20,Esteban Vargas,22,esteban.vargas@example.com,3.2,Historia,Carlos Ruiz
